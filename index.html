@@ -107,10 +107,10 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;hei
 .cube-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:center}
 .cube-top .tile{aspect-ratio:4/3}
 @media(max-width:760px){.cube-top{grid-template-columns:1fr}}
-.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
 .flow .tile{aspect-ratio:1}
 .flow figcaption{left:10px;bottom:10px;font-weight:700;font-size:15px}
-.night{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+.night{margin-top:44px;display:grid;grid-template-columns:1fr;gap:12px}
 .night .tile{aspect-ratio:16/9}
 .lineup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
 .lv{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:16px;padding:20px}
@@ -297,13 +297,10 @@ footer img{width:150px}
     <div class="flow">
       <figure class="tile"><img src="img/asm1.webp" alt="엘이디를 붙인 큐브 틀을 들고 조립하는 학생" loading="lazy"><figcaption>조립하고</figcaption></figure>
       <figure class="tile"><img src="img/class-programming.webp" alt="블록코딩으로 큐브를 프로그래밍하는 학생" loading="lazy"><figcaption>프로그래밍하고</figcaption></figure>
-      <figure class="tile"><img src="img/cube-stack.webp" alt="쌓아 올린 큐브 작품" loading="lazy" style="background:#0a1020;object-fit:contain"><figcaption>작품을 만들고</figcaption></figure>
-      <figure class="tile"><img src="img/exhibit-plant.webp" alt="식물 사이에 놓인 큐브 전시" loading="lazy"><figcaption>전시합니다</figcaption></figure>
     </div>
 
     <div class="night">
       <figure class="tile"><video src="video/class-glow.mp4" poster="img/class-glow-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="불 꺼진 교실에서 학생들이 빛나는 큐브를 들어 올리는 영상"></video><figcaption>불을 끄면, 교실이 전시장이 됩니다</figcaption></figure>
-      <figure class="tile"><img src="img/asm3.webp" alt="회로 기판과 엘이디, 조립 설명서" loading="lazy"><figcaption>회로부터 직접</figcaption></figure>
     </div>
 
     <h3 style="margin-top:48px">라인업</h3>
