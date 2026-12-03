@@ -96,7 +96,7 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;hei
 .campwall{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;margin:0 0 24px}
 .campwall .cw-big{grid-row:span 2;aspect-ratio:auto;min-height:360px}
 .campwall .tile:not(.cw-big){aspect-ratio:16/10}
-.campwall.two{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.campwall.two .tile{aspect-ratio:4/3}
+.campwall.one{grid-template-columns:1fr}.campwall.one .tile{aspect-ratio:16/10}
 @media(max-width:760px){.campwall{grid-template-columns:1fr;margin-top:0}.campwall .cw-big{min-height:0;aspect-ratio:4/3}}
 .pics.side .tile:first-child{grid-row:span 2;aspect-ratio:auto;min-height:320px}
 .pics.side .tile:not(:first-child){aspect-ratio:4/3}
@@ -216,7 +216,7 @@ footer img{width:150px}
     <h2>인공지능 시대에는 좋은 질문이 곧 실력입니다</h2>
 
     <article class="prog">
-      <header class="prog-head"><span class="tag">유아 · 초등</span><h3>학년별 수업</h3></header>
+      <div class="prog-head"><span class="tag">유아 · 초등</span><h3>학년별 수업</h3></div>
       <div class="pics three">
         <figure class="tile"><img src="img/prog.webp" alt="노트북으로 블록 프로그래밍을 하며 빛나는 큐브를 들어 보는 학생들" loading="lazy"></figure>
         <figure class="tile"><img src="img/kinder.webp" alt="작은 로봇을 선 위에 올려 보는 유치원 수업" loading="lazy"></figure>
@@ -228,7 +228,7 @@ footer img{width:150px}
     </article>
 
     <article class="prog flip">
-      <header class="prog-head"><span class="tag">중학교 · 고등학교</span><h3>중고등 인공지능·진로 수업</h3></header>
+      <div class="prog-head"><span class="tag">중학교 · 고등학교</span><h3>중고등 인공지능·진로 수업</h3></div>
       <div class="pics three">
         <figure class="tile"><img src="img/ms_lecture.webp" alt="레인보우미러큐브를 들고 설명하는 대표와 학생들" loading="lazy"></figure>
         <figure class="tile"><img src="img/bizcool-class.webp" alt="아두이노로 큐브를 프로그래밍하는 학생" loading="lazy"></figure>
@@ -242,7 +242,7 @@ footer img{width:150px}
     </article>
 
     <article class="prog">
-      <header class="prog-head"><span class="tag">학교 · 기관</span><h3>캠프와 행사 운영</h3></header>
+      <div class="prog-head"><span class="tag">학교 · 기관</span><h3>캠프와 행사 운영</h3></div>
       <div class="pics side">
         <figure class="tile"><video src="video/camp-mat.mp4" poster="img/camp-mat-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="매트를 밟으며 몸으로 참여하는 캠프 활동 영상"></video></figure>
         <figure class="tile"><img src="img/play.webp" alt="화면 앞에서 손을 움직여 게임하는 아이" loading="lazy"></figure>
@@ -252,13 +252,12 @@ footer img{width:150px}
         <p>하루 캠프부터 진로체험, 축제와 전시까지 기획하고 강사와 교구를 함께 운영합니다. 학년별로 출발 부스를 나눠 한 방향으로 돌면, 하루 안에 전 학년이 모두 체험할 수 있습니다.</p>
         <ul class="dots"><li>몸과 손 동작을 인식하는 인공지능 게임을 직접 개발해 운영</li><li>학년별 부스 로테이션 설계</li><li>진로 행사와 박람회 체험 부스</li><li>학생 작품 전시</li></ul></div>
     </article>
-    <div class="campwall two">
+    <div class="campwall one">
       <figure class="tile"><img src="img/camp_space.webp" alt="체육관 전체에 펼쳐진 체험 부스와 아이들" loading="lazy" style="object-position:50% 60%"></figure>
-      <figure class="tile"><img src="img/camp_stage.webp" alt="무대 화면에 띄운 체험 부스 운영 안내" loading="lazy"></figure>
     </div>
 
     <article class="prog flip">
-      <header class="prog-head"><span class="tag">선생님</span><h3>교사 연수</h3></header>
+      <div class="prog-head"><span class="tag">선생님</span><h3>교사 연수</h3></div>
       <div class="pics three">
         <figure class="tile"><img src="img/tt_her.webp" alt="선생님들 앞에서 연수를 진행하는 대표" loading="lazy"></figure>
         <figure class="tile"><img src="img/tt_back.webp" alt="노트북으로 실습하는 선생님들" loading="lazy"></figure>
@@ -270,7 +269,7 @@ footer img{width:150px}
     </article>
 
     <article class="prog">
-      <header class="prog-head"><span class="tag">학부모 · 성인</span><h3>학부모와 성인 디지털 교육</h3></header>
+      <div class="prog-head"><span class="tag">학부모 · 성인</span><h3>학부모와 성인 디지털 교육</h3></div>
       <div class="pics one"><figure class="tile"><img src="img/parent.webp" alt="학부모 대상 강의를 하는 대표" loading="lazy"></figure></div>
       <div>
         <p>처음 쓰는 사람도 겁내지 않도록, 생활 속 쓰임부터 천천히 시작합니다.</p>
