@@ -3,58 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>은하에듀테크</title>
-<meta name="description" content="은하에듀테크 — 학교와 기관을 찾아가 인공지능·디지털 교육을 기획하고, 공간을 만들고, 직접 가르치는 교육 전문기관. 여성기업, 학교장터 공급.">
+<title>은하에듀테크 | 예술과 기술, 그리고 교육의 융합</title>
+<meta name="description" content="은하에듀테크 — 예술과 기술, 교육을 잇는 인공지능·디지털 교육 전문기관. 유아·초등·중고등 수업, 캠프와 행사, 교사 연수, 교육공간 조성, 자체 개발 교구 레인보우미러큐브. 여성기업, 학교장터 공급.">
 <link rel="icon" href="img/symbol.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
-/* VOICE: 밝고 따뜻한 교육 회사, 그러나 연구하는 회사다운 단정함
-   IDEA: 거울 큐브 속 끝없이 이어지는 빛 — 교실에서 시작해 전시로 번지는 빛
-   PICTURE: 첫 화면에 실제 미러큐브 전시 벽 사진, 빛이 번지는 테두리
-   COLOUR and TYPE: 로고 파랑이 주인, 배너 주황이 포인트, 흰 바탕 / Noto Sans KR
-   LAYOUT: 넓은 띠 단위, 세 기둥 → 프로그램 → 공간 → 미러큐브 → 대표 → 문의 */
+/* VOICE: 예술가가 만든 교육 회사 — 밝고 단정하되 전시장 같은 여백
+   IDEA: 거울 큐브 속 끝없이 이어지는 빛, 교실이 전시장이 되는 순간
+   PICTURE: 현장 사진과 짧은 빛 영상을 크고 작게 엮은 모자이크
+   COLOUR and TYPE: 로고 파랑 주인, 주황 포인트, 밤 장면은 깊은 남색 / 제목 Hahmlet, 본문 Noto Sans KR
+   LAYOUT: 넓은 띠, 섹션마다 큰 사진 하나와 작은 사진 여럿을 다르게 배치 */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0d1626);--soft:light-dark(#eef4fc,#14223a);--ink:light-dark(#14213a,#e8eefa);
---mute:light-dark(#4d5d78,#a9b6cc);--blue:#2a62b2;--blue2:light-dark(#2a62b2,#7fa9ec);--deep:light-dark(#173e7a,#0a1324);
---orange:#f2791f;--line:light-dark(#d9e3f2,#26385a)}
+--bg:light-dark(#ffffff,#0d1626);--soft:light-dark(#f1f5fb,#14223a);--ink:light-dark(#14213a,#e8eefa);
+--mute:light-dark(#4d5d78,#a9b6cc);--blue:#2a62b2;--blue2:light-dark(#2a62b2,#8db3f0);--deep:light-dark(#173e7a,#0a1324);
+--night:#0a1020;--orange:#f2791f;--line:light-dark(#dce5f2,#26385a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
-img{max-width:100%;display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+img,video{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1200px;margin:0 auto}
-.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
-h1,h2,h3{line-height:1.2;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,3.6vw,40px);font-weight:900;letter-spacing:-.02em}
-h3{font-size:20px;font-weight:700}
+.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
+h1,h2,h3{font-family:"Hahmlet",serif;line-height:1.2;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+h3{font-size:21px;font-weight:700}
 p{margin:.6em 0}
-.lead{font-size:18px;color:var(--mute);max-width:46em}
-.draft{background:var(--orange);color:#fff;text-align:center;font-size:14px;padding:6px 12px}
+.lead{font-size:18px;color:var(--mute);max-width:44em}
+.eyebrow{font-size:14px;font-weight:700;color:var(--orange);margin-bottom:10px;display:block}
 /* header */
 header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);max-width:1300px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px;color:var(--blue2);flex:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Hahmlet",serif;font-weight:800;font-size:20px;color:var(--blue2);flex:none}
 .brand img{width:38px;height:38px}
-.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;font-weight:500;color:var(--mute)}
 .links a:hover,.links a:focus-visible{background:var(--soft);color:var(--ink)}
 .links a.cta{background:var(--blue);color:#fff}
-@media(max-width:820px){.nav{flex-wrap:wrap;gap:6px}.links{margin-left:0;width:100%}}
+@media(max-width:860px){.nav{flex-wrap:wrap;gap:6px}.links{margin-left:0;width:100%}}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
 /* hero */
 .hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:900;letter-spacing:-.03em}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,4.8vw,56px);font-weight:800;line-height:1.15}
 .hero p{color:#d5e1f5;font-size:18px;max-width:30em}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
 .btn.o{background:var(--orange);color:#fff}.btn.g{border:1.5px solid #ffffff80;color:#fff}
-.btn:focus-visible,.links a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-.glow{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px #ffffff26,0 30px 80px -20px #6fc3ff80,0 0 120px -30px #ff6ad5aa}
-.glow img{width:100%;aspect-ratio:1.14;object-fit:cover}
-.glow figcaption{position:absolute;left:14px;bottom:12px;font-size:13px;background:#0009;padding:4px 10px;border-radius:999px}
+.glow{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px #ffffff26,0 30px 80px -20px #6fc3ff80,0 0 120px -30px #ff9a5aaa}
+.glow img{width:100%;aspect-ratio:16/9.6;object-fit:cover}
 .trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;padding-top:22px;border-top:1px solid #ffffff2e;font-size:15px;color:#c9d7ef}
 .trust b{color:#fff}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
@@ -62,52 +61,68 @@ header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 9
 .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
 .pillar{background:var(--soft);border-radius:18px;padding:26px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .2s}
 .pillar:hover{transform:translateY(-3px)}
-.pillar .k{font-size:14px;font-weight:700;color:var(--orange)}
-.pillar h3{font-size:24px;font-weight:900}
+.pillar h3{font-size:25px}
 .pillar p{color:var(--mute);margin:0}
 .pillar .more{margin-top:auto;padding-top:12px;font-weight:700;color:var(--blue2);font-size:15px}
 @media(max-width:760px){.pillars{grid-template-columns:1fr}}
+/* media tiles */
+.tile{position:relative;border-radius:16px;overflow:hidden;background:var(--soft);margin:0}
+.tile img,.tile video{width:100%;height:100%;object-fit:cover}
+.tile figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:#0009;padding:4px 10px;border-radius:999px;max-width:calc(100% - 24px)}
+/* mosaic */
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,210px);gap:12px;margin-top:34px}
+.m-big{grid-column:span 2;grid-row:span 2}.m-tall{grid-row:span 2}.m-wide{grid-column:span 2}
+@media(max-width:760px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.m-tall{grid-row:span 2}}
 /* programs */
 .alt{background:var(--soft)}
-.progs{display:grid;gap:22px;margin-top:34px}
-.prog{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,3vw,36px);background:var(--bg);border-radius:20px;padding:clamp(16px,2.4vw,26px);align-items:center}
-.prog:nth-child(even) .ph{order:2}
-.ph{border-radius:14px;overflow:hidden;aspect-ratio:16/10;background:var(--soft)}
-.ph img{width:100%;height:100%;object-fit:cover}
-.ph.empty{display:grid;place-items:center;text-align:center;color:var(--mute);font-size:14px;background:repeating-linear-gradient(135deg,var(--soft) 0 14px,color-mix(in srgb,var(--soft) 70%,var(--line)) 14px 28px)}
-.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--blue2);background:color-mix(in srgb,var(--blue) 12%,transparent);padding:3px 10px;border-radius:999px;margin-bottom:8px}
-.prog h3{font-size:24px;font-weight:900}
-ul.dots{padding:0;margin:12px 0 0;list-style:none;display:grid;gap:6px}
+.prog{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:center;padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
+.prog:first-of-type{border-top:0}
+.prog.flip .pics{order:2}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--blue2);background:color-mix(in srgb,var(--blue) 12%,transparent);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.prog h3{font-size:clamp(24px,2.6vw,30px);font-weight:800}
+ul.dots{padding:0;margin:14px 0 0;list-style:none;display:grid;gap:6px}
 ul.dots li{padding-left:18px;position:relative}
-ul.dots li::before{content:"";position:absolute;left:2px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--orange)}
-@media(max-width:760px){.prog{grid-template-columns:1fr}.prog:nth-child(even) .ph{order:0}}
-/* steps */
+ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.pics{display:grid;gap:10px}
+.pics.one .tile{aspect-ratio:4/3}
+.pics.three{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto}
+.pics.three .tile:first-child{grid-column:span 2;aspect-ratio:16/9}
+.pics.three .tile:not(:first-child){aspect-ratio:4/3}
+.pics.side{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.pics.side .tile:first-child{grid-row:span 2;aspect-ratio:auto;min-height:320px}
+.pics.side .tile:not(:first-child){aspect-ratio:4/3}
+@media(max-width:760px){.prog{grid-template-columns:1fr}.prog.flip .pics{order:0}.pics.side .tile:first-child{min-height:220px}}
+/* space */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px;counter-reset:s}
 .step{border-top:3px solid var(--blue);padding-top:14px}
-.step::before{counter-increment:s;content:counter(s);display:block;font-size:40px;font-weight:900;color:var(--blue2);line-height:1}
+.step::before{counter-increment:s;content:counter(s);display:block;font-family:"Hahmlet",serif;font-size:42px;font-weight:800;color:var(--blue2);line-height:1}
 .step h3{margin-top:8px}
 .step p{color:var(--mute);font-size:15.5px}
 @media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center;margin-top:34px}
-@media(max-width:760px){.two{grid-template-columns:1fr}}
-.note{background:var(--soft);border-radius:14px;padding:18px 20px;margin-top:22px}
+.wide{margin-top:34px;aspect-ratio:21/9}
+@media(max-width:760px){.wide{aspect-ratio:4/3}}
 /* cube */
-.cube{background:#0b1220;color:#eaf1ff}
+.cube{background:var(--night);color:#eaf1ff}
 .cube .lead{color:#b9c7e2}
-.banner{border-radius:20px;overflow:hidden;margin-top:30px}
+.cube-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:center}
+.cube-top .tile{aspect-ratio:4/3}
+@media(max-width:760px){.cube-top{grid-template-columns:1fr}}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.flow .tile{aspect-ratio:1}
+.flow figcaption{left:10px;bottom:10px;font-weight:700;font-size:15px}
+.night{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+.night .tile{aspect-ratio:16/9}
 .lineup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
 .lv{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:16px;padding:20px}
-.lv b{display:block;font-size:22px;font-weight:900;color:#ffd2ad}
+.lv b{display:block;font-family:"Hahmlet",serif;font-size:24px;font-weight:800;color:#ffd2ad}
 .lv span{color:#b9c7e2;font-size:15px}
-.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
-.flow figure{margin:0}
-.flow img{border-radius:12px;aspect-ratio:1;object-fit:cover;width:100%}
-.flow figcaption{font-weight:700;margin-top:8px;font-size:15px}
-.research{margin-top:30px;border-left:4px solid var(--orange);padding:6px 0 6px 20px;font-size:18px;max-width:46em}
-@media(max-width:760px){.lineup{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.research{margin-top:34px;border-left:4px solid var(--orange);padding:6px 0 6px 20px;font-size:18px;max-width:46em}
+@media(max-width:760px){.lineup{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.night{grid-template-columns:1fr}}
 /* about */
-.facts{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
-.facts li{border-bottom:1px solid var(--line);padding-bottom:10px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center}
+.about .tile{aspect-ratio:16/10}
+.quote{font-family:"Hahmlet",serif;font-size:clamp(22px,2.4vw,28px);font-weight:700;line-height:1.5;margin:18px 0 10px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
 /* contact */
 .contact{background:var(--blue);color:#fff}
 .cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
@@ -121,7 +136,6 @@ footer img{width:150px}
 </style>
 </head>
 <body>
-
 <header>
   <nav class="nav" aria-label="주 메뉴">
     <a class="brand" href="#top"><img src="img/symbol.png" alt="">은하에듀테크</a>
@@ -151,93 +165,134 @@ footer img{width:150px}
         <span>자체 개발 교구 <b>레인보우미러큐브</b></span>
       </div>
     </div>
-    <figure class="glow" style="margin:0">
-      <img src="img/banner-o.webp" alt="레인보우미러큐브를 들고 활짝 웃는 아이들" style="aspect-ratio:16/9.6">
-    </figure>
+    <figure class="glow"><img src="img/banner-o.webp" alt="레인보우미러큐브를 들고 활짝 웃는 아이들"></figure>
   </div>
 </section>
 
 <section class="band" id="what">
   <div class="wrap">
-    <h2>은하에듀테크가 하는 일</h2>
+    <span class="eyebrow">은하에듀테크가 하는 일</span>
+    <h2>가르치고, 만들고, 개발합니다</h2>
     <p class="lead">처음 상담부터 수업, 공간, 교구까지 한 회사가 끝까지 맡습니다.</p>
     <div class="pillars">
-      <a class="pillar" href="#programs"><span class="k">가르치는 일</span><h3>교육 프로그램</h3><p>초등부터 중고등, 교사, 시니어까지. 대상에 맞춰 수업을 설계하고 직접 운영합니다.</p><span class="more">프로그램 보기 →</span></a>
-      <a class="pillar" href="#space"><span class="k">만드는 일</span><h3>교육공간 조성</h3><p>인공지능 융합교실을 기획하고 기자재를 구성해 설치하고, 쓰는 방법까지 안내합니다.</p><span class="more">진행 과정 보기 →</span></a>
-      <a class="pillar" href="#cube"><span class="k">도구를 만드는 일</span><h3>교구 개발과 납품</h3><p>직접 개발한 레인보우미러큐브와, 학교에 맞춘 교구 구성을 학교장터로 공급합니다.</p><span class="more">미러큐브 보기 →</span></a>
+      <a class="pillar" href="#programs"><span class="eyebrow" style="margin:0">가르치는 일</span><h3>교육 프로그램</h3><p>유아부터 중고등, 교사와 학부모까지. 대상에 맞춰 수업을 설계하고 직접 운영합니다.</p><span class="more">프로그램 보기 →</span></a>
+      <a class="pillar" href="#space"><span class="eyebrow" style="margin:0">만드는 일</span><h3>교육공간 조성</h3><p>인공지능 융합교실을 기획하고 기자재를 구성해 설치하고, 쓰는 방법까지 안내합니다.</p><span class="more">진행 과정 보기 →</span></a>
+      <a class="pillar" href="#cube"><span class="eyebrow" style="margin:0">도구를 만드는 일</span><h3>교구 개발과 납품</h3><p>직접 개발한 레인보우미러큐브와, 학교에 맞춘 교구 구성을 학교장터로 공급합니다.</p><span class="more">미러큐브 보기 →</span></a>
     </div>
   </div>
 </section>
 
-<section class="band alt" id="programs">
+<section class="band alt" id="scenes">
   <div class="wrap">
-    <h2>교육 프로그램</h2>
-    <p class="lead">정답을 알려 주기보다 질문하고, 만들고, 표현하게 하는 수업입니다. 학교 일정과 예산에 맞춰 차시와 규모를 구성합니다.</p>
-    <div class="progs">
-      <article class="prog">
-        <div class="ph"><img src="img/class-elementary.webp" alt="초등학생들이 노트북으로 블록코딩을 하는 교실" loading="lazy"></div>
-        <div><span class="tag">초등학교</span><h3>초등 인공지능·디지털 수업</h3>
-          <p>학년 수준에 맞춰 정규 수업, 방과후, 프로젝트 수업으로 운영합니다.</p>
-          <ul class="dots"><li>생성형 인공지능에게 질문하고 답을 판단하는 인공지능 리터러시</li><li>태블릿과 캔바로 책과 영상 만들기</li><li>엔트리로 인공지능 모델을 학습시키고 코딩하기</li><li>로봇과 피지컬 컴퓨팅, 몸으로 하는 코딩</li><li>인공지능 윤리 수업</li></ul></div>
-      </article>
-      <article class="prog">
-        <div class="ph"><img src="img/class-textcoding.webp" alt="노트북의 텍스트 코드와 연결된 레인보우미러큐브" loading="lazy"></div>
-        <div><span class="tag">중학교 · 고등학교</span><h3>중고등 인공지능 수업</h3>
-          <p>코드와 센서, 디자인과 기획을 연결해 결과물이 남는 수업을 합니다.</p>
-          <ul class="dots"><li>텍스트 코딩으로 센서와 빛 제어하기</li><li>p5.js로 만드는 미디어아트</li><li>생성형 인공지능 서비스 기획</li><li>인공지능과 함께하는 창업·기업가정신 교육</li></ul></div>
-      </article>
-      <article class="prog">
-        <div class="ph empty"><span>캠프 현장 사진이 들어갈 자리</span></div>
-        <div><span class="tag">학교 · 기관</span><h3>캠프와 행사 운영</h3>
-          <p>하루 캠프부터 진로체험, 축제와 전시까지 기획하고 강사와 교구를 함께 운영합니다.</p>
-          <ul class="dots"><li>학년별로 부스를 도는 체험 캠프 설계</li><li>몸과 손 동작을 인식하는 인공지능 게임 체험</li><li>인공지능 진로체험 캠프</li><li>학생 작품 전시와 발표회</li></ul></div>
-      </article>
-      <article class="prog">
-        <div class="ph"><img src="img/teacher-training.webp" alt="레인보우미러큐브 교사 연수가 열린 교육장" loading="lazy"></div>
-        <div><span class="tag">선생님</span><h3>교사 연수</h3>
-          <p>다음 날 교실에서 바로 쓸 수 있는 실습 중심 연수입니다.</p>
-          <ul class="dots"><li>수업에 바로 쓰는 생성형 인공지능</li><li>피지컬 컴퓨팅과 미러큐브 수업 설계</li><li>특수교육 현장을 위한 인공지능·디지털 연수</li></ul></div>
-      </article>
-      <article class="prog">
-        <div class="ph empty"><span>성인·시니어 수업 사진이 들어갈 자리</span></div>
-        <div><span class="tag">성인 · 시니어</span><h3>성인과 시니어 디지털 교육</h3>
-          <p>처음 쓰는 사람도 겁내지 않도록 천천히, 생활 속 쓰임부터 시작합니다.</p>
-          <ul class="dots"><li>스마트폰과 생성형 인공지능 첫걸음</li><li>사진과 인공지능으로 내 이야기 만들기</li></ul></div>
-      </article>
+    <span class="eyebrow">현장에서</span>
+    <h2>아이들의 작품이 빛이 되는 곳</h2>
+    <p class="lead">교실에서 시작한 작은 큐브가 모이면 전시가 되고, 박람회의 한 벽이 됩니다.</p>
+    <div class="mosaic">
+      <figure class="tile m-big"><video src="video/wall.mp4" poster="img/wall-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="큐브를 쌓아 만든 빛의 벽이 색을 바꾸는 영상"></video><figcaption>큐브를 모아 만든 빛의 벽</figcaption></figure>
+      <figure class="tile m-tall"><img src="img/kintex.webp" alt="박람회의 은하에듀테크 전시 부스" loading="lazy"><figcaption>로봇 박람회 전시</figcaption></figure>
+      <figure class="tile"><video src="video/garden.mp4" poster="img/garden-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="식물 사이에서 빛나는 큐브 전시 영상"></video></figure>
+      <figure class="tile"><img src="img/booth.webp" alt="진로 행사의 레인보우미러큐브 부스" loading="lazy"></figure>
+      <figure class="tile m-wide"><video src="video/lineup.mp4" poster="img/lineup-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="여러 색 큐브가 나란히 빛나는 영상"></video></figure>
+      <figure class="tile m-wide"><img src="img/class-elementary.webp" alt="큐브를 앞에 두고 코딩하는 교실" loading="lazy"></figure>
     </div>
   </div>
 </section>
 
-<section class="band" id="space">
+<section class="band" id="programs">
   <div class="wrap">
-    <h2>교육공간 조성</h2>
-    <p class="lead">인공지능 융합교실을 처음부터 끝까지 함께 만듭니다. 공간과 예산에 맞춰 교구를 고르고, 설치한 뒤 선생님들이 바로 쓸 수 있게 안내합니다.</p>
+    <span class="eyebrow">교육 프로그램</span>
+    <h2>질문하고, 만들고, 표현하는 수업</h2>
+    <p class="lead">정답을 알려 주기보다 아이들이 스스로 만들고 표현하게 합니다. 일정과 예산에 맞춰 차시와 규모를 구성합니다.</p>
+
+    <article class="prog">
+      <div class="pics three">
+        <figure class="tile"><img src="img/prog.webp" alt="노트북으로 블록코딩을 하며 빛나는 큐브를 들어 보는 학생들" loading="lazy"></figure>
+        <figure class="tile"><img src="img/kinder.webp" alt="작은 로봇을 선 위에 올려 보는 유치원 수업" loading="lazy"></figure>
+        <figure class="tile"><img src="img/asm2.webp" alt="큐브 부품을 조립하는 손" loading="lazy"></figure>
+      </div>
+      <div><span class="tag">유아 · 초등</span><h3>유아·초등 인공지능·디지털 수업</h3>
+        <p>작은 로봇과 놀이로 시작해, 학년이 올라가면 직접 코딩하고 작품을 만듭니다.</p>
+        <ul class="dots"><li>작은 로봇으로 배우는 순서와 방향</li><li>생성형 인공지능에게 질문하고 답을 판단하기</li><li>태블릿과 캔바로 책과 영상 만들기</li><li>엔트리로 인공지능 모델을 학습시키고 코딩하기</li><li>로봇과 피지컬 컴퓨팅, 인공지능 윤리</li></ul></div>
+    </article>
+
+    <article class="prog flip">
+      <div class="pics one"><figure class="tile"><img src="img/ms_lecture.webp" alt="레인보우미러큐브를 들고 설명하는 대표와 학생들" loading="lazy"></figure></div>
+      <div><span class="tag">중학교 · 고등학교</span><h3>중고등 인공지능 수업</h3>
+        <p>코드와 센서, 디자인과 기획을 연결해 결과물이 남는 수업을 합니다.</p>
+        <ul class="dots"><li>텍스트 코딩으로 센서와 빛 제어하기</li><li>p5.js로 만드는 미디어아트</li><li>생성형 인공지능 서비스 기획</li><li>인공지능과 함께하는 창업·기업가정신 교육</li></ul></div>
+    </article>
+
+    <article class="prog">
+      <div class="pics side">
+        <figure class="tile"><img src="img/play.webp" alt="화면 앞에서 손을 움직여 게임하는 아이" loading="lazy"><figcaption>AI 미래도시 수호대</figcaption></figure>
+        <figure class="tile"><img src="img/game.webp" alt="몸 위에 로봇 갑옷이 입혀지는 게임 화면" loading="lazy"></figure>
+        <figure class="tile"><img src="img/booth_ai.webp" alt="체험 부스 전경" loading="lazy"></figure>
+      </div>
+      <div><span class="tag">학교 · 기관</span><h3>캠프와 행사 운영</h3>
+        <p>하루 캠프부터 진로체험, 축제와 전시까지 기획하고 강사와 교구를 함께 운영합니다. 학년별로 출발 부스를 나눠 한 방향으로 돌면, 하루 안에 전 학년이 모두 체험할 수 있습니다.</p>
+        <ul class="dots"><li>몸과 손 동작을 인식하는 인공지능 게임을 직접 개발해 운영</li><li>학년별 부스 로테이션 설계</li><li>진로 행사와 박람회 체험 부스</li><li>학생 작품 전시</li></ul></div>
+    </article>
+
+    <article class="prog flip">
+      <div class="pics three">
+        <figure class="tile"><img src="img/tt_her.webp" alt="선생님들 앞에서 연수를 진행하는 대표" loading="lazy"></figure>
+        <figure class="tile"><img src="img/tt_back.webp" alt="노트북으로 실습하는 선생님들" loading="lazy"></figure>
+        <figure class="tile"><img src="img/tv_cubes.webp" alt="연수용 큐브와 화면" loading="lazy"></figure>
+      </div>
+      <div><span class="tag">선생님</span><h3>교사 연수</h3>
+        <p>다음 날 교실에서 바로 쓸 수 있는 실습 중심 연수입니다. 이틀 과정 직무연수부터 짧은 특강까지 운영합니다.</p>
+        <ul class="dots"><li>빛의 원리와 미러큐브로 여는 융합 수업</li><li>텍스트 코딩과 블루투스 통신</li><li>바이브코딩으로 만드는 미러큐브 컨트롤러</li><li>특수교육 현장을 위한 인공지능·디지털 연수</li></ul></div>
+    </article>
+
+    <article class="prog">
+      <div class="pics one"><figure class="tile"><img src="img/parent.webp" alt="학부모 대상 강의를 하는 대표" loading="lazy"></figure></div>
+      <div><span class="tag">학부모 · 성인</span><h3>학부모와 성인 디지털 교육</h3>
+        <p>처음 쓰는 사람도 겁내지 않도록, 생활 속 쓰임부터 천천히 시작합니다.</p>
+        <ul class="dots"><li>생성형 인공지능 처음 써 보기</li><li>캔바와 인공지능으로 나만의 작품 만들기</li><li>아이와 함께 이야기하는 디지털 생활</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<section class="band alt" id="space">
+  <div class="wrap">
+    <span class="eyebrow">교육공간 조성</span>
+    <h2>수업이 살아나는 공간을 만듭니다</h2>
+    <p class="lead">공간과 예산에 맞춰 교구를 고르고, 설치한 뒤 선생님들이 바로 쓸 수 있게 안내합니다.</p>
     <div class="steps">
       <div class="step"><h3>상담</h3><p>학교의 목표, 공간, 예산, 일정을 함께 확인합니다.</p></div>
       <div class="step"><h3>구성 설계</h3><p>수업에 맞는 교구와 기자재, 배치와 동선을 제안합니다.</p></div>
       <div class="step"><h3>납품과 설치</h3><p>학교장터로 공급하고 현장에 설치합니다.</p></div>
       <div class="step"><h3>활용 교육</h3><p>선생님들께 사용법과 수업 활용 방법을 안내합니다.</p></div>
     </div>
-    <div class="two">
-      <div class="ph empty"><span>교육공간 사진이 들어갈 자리</span></div>
-      <div class="note"><h3>우리 학교에 맞는 공간을 함께 설계합니다</h3><p>새로 짓는 교실부터 기존 교실을 바꾸는 일까지, 수업에서 실제로 쓰일 수 있도록 구성합니다.</p></div>
-    </div>
+    <figure class="tile wide"><img src="img/space.webp" alt="육각형 조명과 로봇 트랙이 있는 인공지능 융합교실" loading="lazy"><figcaption>인공지능 융합교실</figcaption></figure>
   </div>
 </section>
 
 <section class="band cube" id="cube">
   <div class="wrap">
-    <h2>레인보우미러큐브</h2>
-    <p class="lead">은하에듀테크가 직접 개발한 피지컬 컴퓨팅 교구입니다. 거울 속으로 끝없이 이어지는 빛 안에서, 아이들은 코딩으로 자기만의 빛과 소리를 만들고 작품으로 전시합니다. 실용신안 출원 제품입니다.</p>
-    <div class="banner"><img src="img/exhibit-wall.webp" alt="식물 사이에 레인보우미러큐브를 쌓아 만든 빛의 벽 전시" loading="lazy" style="width:100%;max-height:560px;object-fit:cover"></div>
-    <h3 style="margin-top:40px">수업은 이렇게 흘러갑니다</h3>
-    <div class="flow">
-      <figure><img src="img/class-assembly.webp" alt="조립도를 보며 큐브를 조립하는 손" loading="lazy"><figcaption>조립하고</figcaption></figure>
-      <figure><img src="img/class-programming.webp" alt="블록코딩으로 큐브를 프로그래밍하는 학생" loading="lazy"><figcaption>프로그래밍하고</figcaption></figure>
-      <figure><img src="img/exhibit-star.webp" alt="별 모양 빛을 낸 학생 작품" loading="lazy"><figcaption>작품을 만들고</figcaption></figure>
-      <figure><img src="img/exhibit-plant.webp" alt="식물 사이에 놓인 큐브 전시" loading="lazy"><figcaption>전시합니다</figcaption></figure>
+    <div class="cube-top">
+      <div>
+        <span class="eyebrow">자체 개발 교구</span>
+        <h2>레인보우미러큐브</h2>
+        <p class="lead">거울 속으로 끝없이 이어지는 빛 안에서, 아이들은 코딩으로 자기만의 빛과 소리를 만들고 작품으로 전시합니다. 실용신안 출원 제품입니다.</p>
+      </div>
+      <figure class="tile"><img src="img/tower.webp" alt="빛나는 레인보우미러큐브들" loading="lazy"></figure>
     </div>
-    <h3 style="margin-top:40px">라인업</h3>
+
+    <h3 style="margin-top:48px">수업은 이렇게 흘러갑니다</h3>
+    <div class="flow">
+      <figure class="tile"><img src="img/asm1.webp" alt="엘이디를 붙인 큐브 틀을 들고 조립하는 학생" loading="lazy"><figcaption>조립하고</figcaption></figure>
+      <figure class="tile"><img src="img/class-programming.webp" alt="블록코딩으로 큐브를 프로그래밍하는 학생" loading="lazy"><figcaption>프로그래밍하고</figcaption></figure>
+      <figure class="tile"><img src="img/exhibit-star.webp" alt="별 모양 빛을 낸 학생 작품" loading="lazy"><figcaption>작품을 만들고</figcaption></figure>
+      <figure class="tile"><img src="img/exhibit-plant.webp" alt="식물 사이에 놓인 큐브 전시" loading="lazy"><figcaption>전시합니다</figcaption></figure>
+    </div>
+
+    <div class="night">
+      <figure class="tile"><video src="video/class-glow.mp4" poster="img/class-glow-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="불 꺼진 교실에서 학생들이 빛나는 큐브를 들어 올리는 영상"></video><figcaption>불을 끄면, 교실이 전시장이 됩니다</figcaption></figure>
+      <figure class="tile"><img src="img/asm3.webp" alt="회로 기판과 엘이디, 조립 설명서" loading="lazy"><figcaption>회로부터 직접</figcaption></figure>
+    </div>
+
+    <h3 style="margin-top:48px">라인업</h3>
     <p class="lead" style="margin-top:6px">완제품과 조립형 키트 두 가지 형태로, 기능에 따라 세 단계가 있습니다.</p>
     <div class="lineup">
       <div class="lv"><b>Basic</b><span>엘이디와 초음파 센서</span></div>
@@ -249,11 +304,11 @@ footer img{width:150px}
 </section>
 
 <section class="band" id="about">
-  <div class="wrap two" style="margin-top:0">
-    <div class="ph empty" style="aspect-ratio:4/5"><span>대표 강의 사진이 들어갈 자리</span></div>
+  <div class="wrap about">
+    <figure class="tile"><img src="img/moon.webp" alt="캔바로 만든 달항아리 작품 앞에서 설명하는 대표" loading="lazy"></figure>
     <div>
-      <h2>대표 이은하</h2>
-      <p class="lead" style="font-size:20px;color:var(--ink)">아이들은 누구나 하고 싶은 말이 있습니다.<br>인공지능과 코딩은 그 말을 꺼내는 새로운 방법이 될 수 있습니다.</p>
+      <span class="eyebrow">대표 이은하</span>
+      <p class="quote">아이들은 누구나 하고 싶은 말이 있습니다.<br>인공지능과 코딩은 그 말을 꺼내는 새로운 방법이 될 수 있습니다.</p>
       <p class="lead">예술을 전공하고 인공지능을 공부한 사람으로서, 아이들이 기술로 자기 생각을 표현하는 수업을 만듭니다.</p>
       <p style="color:var(--mute);margin-top:18px">예술 · 인공지능 · 교육</p>
     </div>
@@ -262,7 +317,8 @@ footer img{width:150px}
 
 <section class="band alt" id="stories">
   <div class="wrap">
-    <h2>현장 이야기</h2>
+    <span class="eyebrow">현장 이야기</span>
+    <h2>수업과 전시의 기록</h2>
     <p class="lead">수업과 캠프, 전시 현장의 이야기는 블로그에 기록하고 있습니다.</p>
     <div class="btns"><a class="btn o" href="https://blog.naver.com/eunhaedutech">블로그에서 보기</a></div>
   </div>
