@@ -89,6 +89,10 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;hei
 .pics.three .tile:first-child{grid-column:span 2;aspect-ratio:16/9}
 .pics.three .tile:not(:first-child){aspect-ratio:4/3}
 .pics.side{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.campwall{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;margin:-28px 0 64px}
+.campwall .cw-big{grid-row:span 2;aspect-ratio:auto;min-height:360px}
+.campwall .tile:not(.cw-big){aspect-ratio:16/10}
+@media(max-width:760px){.campwall{grid-template-columns:1fr;margin-top:0}.campwall .cw-big{min-height:0;aspect-ratio:4/3}}
 .pics.side .tile:first-child{grid-row:span 2;aspect-ratio:auto;min-height:320px}
 .pics.side .tile:not(:first-child){aspect-ratio:4/3}
 @media(max-width:760px){.prog{grid-template-columns:1fr}.prog.flip .pics{order:0}.pics.side .tile:first-child{min-height:220px}}
@@ -246,6 +250,11 @@ footer img{width:150px}
         <p>하루 캠프부터 진로체험, 축제와 전시까지 기획하고 강사와 교구를 함께 운영합니다. 학년별로 출발 부스를 나눠 한 방향으로 돌면, 하루 안에 전 학년이 모두 체험할 수 있습니다.</p>
         <ul class="dots"><li>몸과 손 동작을 인식하는 인공지능 게임을 직접 개발해 운영</li><li>학년별 부스 로테이션 설계</li><li>진로 행사와 박람회 체험 부스</li><li>학생 작품 전시</li></ul></div>
     </article>
+    <div class="campwall">
+      <figure class="tile cw-big"><img src="img/camp_unplug.webp" alt="체험 부스에서 로봇 활동을 듣는 아이들" loading="lazy"></figure>
+      <figure class="tile"><img src="img/camp_mars.webp" alt="태블릿으로 로봇을 움직이는 탐사 미션" loading="lazy"></figure>
+      <figure class="tile"><img src="img/camp_gym.webp" alt="체육관 곳곳에서 진행되는 체험 부스" loading="lazy"></figure>
+    </div>
 
     <article class="prog flip">
       <div class="pics three">
