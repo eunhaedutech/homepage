@@ -122,7 +122,7 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;hei
 .about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center}
 .about .tile{aspect-ratio:16/10}
 .quote{font-family:"Hahmlet",serif;font-size:clamp(22px,2.4vw,28px);font-weight:700;line-height:1.5;margin:18px 0 10px}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
+@media(max-width:760px){.about{grid-template-columns:1fr}.expo-grid{grid-template-columns:1fr!important}}
 /* contact */
 .contact{background:var(--blue);color:#fff}
 .cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
@@ -192,9 +192,9 @@ footer img{width:150px}
       <figure class="tile m-big"><video src="video/wall.mp4" poster="img/wall-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="큐브를 쌓아 만든 빛의 벽이 색을 바꾸는 영상"></video></figure>
       <figure class="tile m-tall"><img src="img/exhibit-wall.webp" alt="식물 사이에 큐브를 쌓아 만든 빛의 벽 전시" loading="lazy" style="object-position:30% 50%"></figure>
       <figure class="tile"><video src="video/garden.mp4" poster="img/garden-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="식물 사이에서 빛나는 큐브 전시 영상"></video></figure>
-      <figure class="tile"><img src="img/booth.webp" alt="진로 행사의 레인보우미러큐브 부스" loading="lazy"></figure>
+      <figure class="tile"><img src="img/glow-star.webp" alt="식물 사이에서 별 모양으로 빛나는 큐브" loading="lazy"></figure>
       <figure class="tile m-wide"><video src="video/lineup.mp4" poster="img/lineup-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="여러 색 큐브가 나란히 빛나는 영상"></video></figure>
-      <figure class="tile m-wide"><img src="img/class-elementary.webp" alt="큐브를 앞에 두고 코딩하는 교실" loading="lazy"></figure>
+      <figure class="tile m-wide"><img src="img/glow-pair.webp" alt="잎사귀 사이로 빛나는 분홍빛 큐브들" loading="lazy" style="object-position:50% 40%"></figure>
     </div>
   </div>
 </section>
@@ -202,10 +202,13 @@ footer img{width:150px}
 
 <section class="band" id="expo" style="padding-bottom:0">
   <div class="wrap">
-    <span class="eyebrow">전시와 박람회</span>
-    <h2>2025 로봇월드 참가</h2>
-    <p class="lead">인천광역시와 인천테크노파크 공동관에서 레인보우미러큐브와 아이들의 작품을 선보였습니다.</p>
-    <figure class="tile" style="margin-top:28px;aspect-ratio:16/10"><img src="img/kintex-full.webp" alt="인천테크노파크 공동관의 은하에듀테크 부스" loading="lazy"></figure>
+    <span class="eyebrow">전시와 행사</span>
+    <h2>박람회와 진로 행사에서</h2>
+    <p class="lead">2025 로봇월드 인천광역시·인천테크노파크 공동관과 진로교육 행사에서 레인보우미러큐브와 아이들의 작품을 선보였습니다.</p>
+    <div style="display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-top:28px" class="expo-grid">
+      <figure class="tile" style="aspect-ratio:16/11"><img src="img/kintex-full.webp" alt="인천테크노파크 공동관의 은하에듀테크 부스" loading="lazy"></figure>
+      <figure class="tile" style="aspect-ratio:auto;min-height:240px"><img src="img/booth.webp" alt="진로교육 행사의 레인보우미러큐브 부스" loading="lazy"></figure>
+    </div>
   </div>
 </section>
 
