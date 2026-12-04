@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캠프와 행사 | 은하에듀테크</title>
+<meta name="description" content="은하에듀테크가 운영한 학교 디지털 캠프와 행사 기록. 손 인식 인공지능 게임, 몸으로 하는 디지털 놀이, 로봇 미션, 학년별 체험 부스 운영.">
+<link rel="icon" href="img/symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* VOICE: 예술가가 만든 교육 회사 — 밝고 단정하되 전시장 같은 여백
+   IDEA: 거울 큐브 속 끝없이 이어지는 빛, 교실이 전시장이 되는 순간
+   PICTURE: 현장 사진과 짧은 빛 영상을 크고 작게 엮은 모자이크
+   COLOUR and TYPE: 로고 파랑 주인, 주황 포인트, 밤 장면은 깊은 남색 / 제목 Hahmlet, 본문 Noto Sans KR
+   LAYOUT: 넓은 띠, 섹션마다 큰 사진 하나와 작은 사진 여럿을 다르게 배치 */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1626);--soft:light-dark(#f1f5fb,#14223a);--ink:light-dark(#14213a,#e8eefa);
+--mute:light-dark(#4d5d78,#a9b6cc);--blue:#2a62b2;--blue2:light-dark(#2a62b2,#8db3f0);--deep:light-dark(#173e7a,#0a1324);
+--night:#0a1020;--orange:#f2791f;--line:light-dark(#dce5f2,#26385a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
+h1,h2,h3{font-family:"Hahmlet",serif;line-height:1.2;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+p{margin:.6em 0}
+.lead{font-size:18px;color:var(--mute);max-width:44em}
+.eyebrow{font-size:14px;font-weight:700;color:var(--orange);margin-bottom:10px;display:block}
+/* header */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);max-width:1300px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Hahmlet",serif;font-weight:800;font-size:20px;color:var(--blue2);flex:none}
+.brand img{width:38px;height:38px}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;font-weight:500;color:var(--mute)}
+.links a:hover,.links a:focus-visible{background:var(--soft);color:var(--ink)}
+.links a.cta{background:var(--blue);color:#fff}
+@media(max-width:860px){.nav{flex-wrap:wrap;gap:6px}.links{margin-left:0;width:100%}}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+/* hero */
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,4.8vw,56px);font-weight:800;line-height:1.15}
+.hero p{color:#d5e1f5;font-size:18px;max-width:30em}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.o{background:var(--orange);color:#fff}.btn.g{border:1.5px solid #ffffff80;color:#fff}
+.glow{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px #ffffff26,0 30px 80px -20px #6fc3ff80,0 0 120px -30px #ff9a5aaa}
+.glow img{width:100%;aspect-ratio:16/9.6;object-fit:cover}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;padding-top:22px;border-top:1px solid #ffffff2e;font-size:15px;color:#c9d7ef}
+.trust b{color:#fff}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.pillar{background:var(--soft);border-radius:18px;padding:26px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .2s}
+.pillar:hover{transform:translateY(-3px)}
+.pillar h3{font-size:25px}
+.pillar p{color:var(--mute);margin:0}
+.pillar .more{margin-top:auto;padding-top:12px;font-weight:700;color:var(--blue2);font-size:15px}
+@media(max-width:760px){.pillars{grid-template-columns:1fr}}
+/* media tiles */
+.tile{position:relative;border-radius:16px;overflow:hidden;background:var(--soft);margin:0}
+.tile img,.tile video{width:100%;height:100%;object-fit:cover}
+.tile figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:#0009;padding:4px 10px;border-radius:999px;max-width:calc(100% - 24px)}
+/* mosaic */
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,210px);gap:12px;margin-top:34px}
+.m-big{grid-column:span 2;grid-row:span 2}.m-tall{grid-row:span 2}.m-wide{grid-column:span 2}
+@media(max-width:760px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.m-tall{grid-row:span 2}}
+/* programs */
+.alt{background:var(--soft)}
+.prog{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:center;padding:clamp(64px,9vw,120px) 0 clamp(28px,4vw,48px);border-top:1px solid var(--line);align-items:start}
+.prog:first-of-type{border-top:0}
+.prog.flip .pics{order:2}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--blue2);background:color-mix(in srgb,var(--blue) 12%,transparent);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.prog h3{font-size:clamp(30px,4.2vw,46px);font-weight:800;line-height:1.2}
+.prog-head{grid-column:1/-1;order:-1;margin-bottom:clamp(4px,1vw,10px)}
+.prog-head .tag{margin-bottom:12px}
+ul.keys{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+ul.keys li{font-weight:700;font-size:15px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--blue2);color:var(--blue2)}
+ul.dots{padding:0;margin:14px 0 0;list-style:none;display:grid;gap:6px}
+ul.dots li{padding-left:18px;position:relative}
+ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.pics{display:grid;gap:10px}
+.pics.one .tile{aspect-ratio:4/3}
+.pics.three{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto}
+.pics.three .tile:first-child{grid-column:span 2;aspect-ratio:16/9}
+.pics.three .tile:not(:first-child){aspect-ratio:4/3}
+.pics.side{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.campwall{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;margin:0 0 24px}
+.campwall .cw-big{grid-row:span 2;aspect-ratio:auto;min-height:360px}
+.campwall .tile:not(.cw-big){aspect-ratio:16/10}
+.campwall.one{grid-template-columns:1fr}.campwall.one .tile{aspect-ratio:16/10}
+@media(max-width:760px){.campwall{grid-template-columns:1fr;margin-top:0}.campwall .cw-big{min-height:0;aspect-ratio:4/3}}
+.pics.side .tile:first-child{grid-row:span 2;aspect-ratio:auto;min-height:320px}
+.pics.side .tile:not(:first-child){aspect-ratio:4/3}
+@media(max-width:760px){.prog{grid-template-columns:1fr}.prog.flip .pics{order:0}.pics.side .tile:first-child{min-height:220px}}
+/* space */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px;counter-reset:s}
+.step{border-top:3px solid var(--blue);padding-top:14px}
+.step::before{counter-increment:s;content:counter(s);display:block;font-family:"Hahmlet",serif;font-size:42px;font-weight:800;color:var(--blue2);line-height:1}
+.step h3{margin-top:8px}
+.step p{color:var(--mute);font-size:15.5px}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.wide{margin-top:34px;aspect-ratio:21/9}
+@media(max-width:760px){.wide{aspect-ratio:4/3}}
+/* cube */
+.cube{background:var(--night);color:#eaf1ff}
+.cube .lead{color:#b9c7e2}
+.cube-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:center}
+.cube-top .tile{aspect-ratio:4/3}
+@media(max-width:760px){.cube-top{grid-template-columns:1fr}}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.flow .tile{aspect-ratio:1}
+.flow figcaption{left:10px;bottom:10px;font-weight:700;font-size:15px}
+.night{margin-top:44px;display:grid;grid-template-columns:1fr;gap:12px}
+.night .tile{aspect-ratio:16/9}
+.lineup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.lv{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:16px;padding:20px}
+.lv b{display:block;font-family:"Hahmlet",serif;font-size:24px;font-weight:800;color:#ffd2ad}
+.lv span{color:#b9c7e2;font-size:15px}
+.research{margin-top:34px;border-left:4px solid var(--orange);padding:6px 0 6px 20px;font-size:18px;max-width:46em}
+@media(max-width:760px){.lineup{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.night{grid-template-columns:1fr;grid-auto-rows:auto}.night .tile{aspect-ratio:16/9}}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center}
+.about .tile{aspect-ratio:16/10}
+.quote{font-family:"Hahmlet",serif;font-size:clamp(22px,2.4vw,28px);font-weight:700;line-height:1.5;margin:18px 0 10px}
+@media(max-width:760px){.about{grid-template-columns:1fr}.expo-grid{grid-template-columns:1fr!important}}
+/* contact */
+.contact{background:var(--blue);color:#fff}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.cbox{background:#ffffff17;border-radius:16px;padding:20px}
+.cbox small{display:block;color:#cfdcf3;font-size:14px}
+.cbox a,.cbox strong{font-size:clamp(16px,4.4vw,20px);font-weight:700;text-decoration:none;overflow-wrap:normal}
+.cbox .mail{white-space:nowrap}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+footer{background:var(--deep);color:#b9c7e2;font-size:14px;padding:34px max(5vw,18px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer img{width:150px}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:22px;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--blue2);color:var(--blue2);font-weight:700;text-decoration:none}
+.gal-sec{margin-top:clamp(48px,7vw,88px)}
+.gal-sec h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;margin:0 0 8px}
+.gal-sec p{color:var(--mute);margin:0 0 20px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gal .tile{aspect-ratio:4/3}
+.gal .wide{grid-column:span 2;aspect-ratio:auto}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal .wide{grid-column:1/-1;aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="nav" aria-label="주 메뉴">
+    <a class="brand" href="index.html"><img src="img/symbol.png" alt="">은하에듀테크</a>
+    <div class="links">
+      <a href="index.html#about">회사 소개</a>
+      <a href="index.html#programs">교육 프로그램</a>
+      <a href="index.html#space">교육공간 조성</a>
+      <a href="index.html#cube">레인보우미러큐브</a>
+      <a href="index.html#stories">현장 이야기</a>
+      <a class="cta" href="index.html#contact">문의하기</a>
+    </div>
+  </nav>
+</header>
+<section class="band" id="top">
+  <div class="wrap">
+    <span class="eyebrow">캠프와 행사</span>
+    <h2>하루 동안, 학교 전체가 놀이터가 됩니다</h2>
+    <p class="lead">손 인식 게임, 몸으로 하는 디지털 놀이, 로봇 미션까지. 학년별로 부스를 돌며 모두가 체험합니다.</p>
+    <div class="gal-sec"><h2>손 인식 인공지능 게임</h2><p>화면 앞에서 손과 팔을 움직여 미래 도시를 지키는 체험형 게임입니다.</p><div class="gal">
+      <figure class="tile wide"><video src="video/camp-gesture.mp4" poster="img/camp-gesture-poster.jpg" muted loop playsinline preload="none" aria-label="손 인식 게임을 하는 학생과 구경하는 아이들"></video></figure>
+      <figure class="tile"><img src="img/camp-gesture2.webp" alt="화면 속 로봇을 향해 손을 뻗는 학생" loading="lazy"></figure>
+      <figure class="tile"><img src="img/play.webp" alt="손을 움직여 게임하는 아이" loading="lazy"></figure>
+      <figure class="tile"><img src="img/game.webp" alt="손 인식 게임 화면" loading="lazy"></figure>
+      <figure class="tile"><img src="img/booth_ai.webp" alt="손 인식 게임 체험 부스" loading="lazy"></figure>
+    </div></div>
+    <div class="gal-sec"><h2>몸으로 하는 디지털 놀이</h2><p>발판을 밟고, 빛을 잡고, 친구를 응원하며 몸으로 순서와 규칙을 익힙니다.</p><div class="gal">
+      <figure class="tile wide"><video src="video/camp-cheer.mp4" poster="img/camp-cheer-poster.jpg" muted loop playsinline preload="none" aria-label="친구를 응원하며 뛰는 아이들"></video></figure>
+      <figure class="tile"><video src="video/camp-mat2.mp4" poster="img/camp-mat2-poster.jpg" muted loop playsinline preload="none" aria-label="발판을 밟으며 미션을 하는 학생"></video></figure>
+      <figure class="tile"><img src="img/camp-pangpang.webp" alt="발판 놀이를 설명하는 선생님과 손 드는 아이들" loading="lazy"></figure>
+      <figure class="tile"><video src="video/camp-mat.mp4" poster="img/camp-mat-poster.jpg" muted loop playsinline preload="none" aria-label="줄지어 앉아 차례를 기다리는 아이들"></video></figure>
+      <figure class="tile"><video src="video/camp-light.mp4" poster="img/camp-light-poster.jpg" muted loop playsinline preload="none" aria-label="빛나는 기둥 사이에서 빛을 잡는 놀이"></video></figure>
+    </div></div>
+    <div class="gal-sec"><h2>로봇 미션</h2><p>태블릿과 카드로 로봇을 움직여 화성을 탐사하고 환경 미션을 해결합니다.</p><div class="gal">
+      <figure class="tile wide"><video src="video/camp-mars.mp4" poster="img/camp-mars-poster.jpg" muted loop playsinline preload="none" aria-label="화성 탐사 매트에서 로봇을 움직이는 아이들"></video></figure>
+      <figure class="tile"><video src="video/camp-robot.mp4" poster="img/camp-robot-poster.jpg" muted loop playsinline preload="none" aria-label="격자판 위에서 로봇을 움직이는 손"></video></figure>
+      <figure class="tile"><img src="img/camp_mars.webp" alt="태블릿으로 로봇을 움직이는 탐사 미션" loading="lazy"></figure>
+      <figure class="tile"><img src="img/camp-unplug2.webp" alt="언플러그드 로봇 활동 설명을 듣는 아이들" loading="lazy"></figure>
+      <figure class="tile"><img src="img/camp_unplug.webp" alt="체험 부스에서 로봇 활동을 듣는 아이들" loading="lazy"></figure>
+    </div></div>
+    <div class="gal-sec"><h2>행사 운영</h2><p>부스 구성부터 학년별 순환 동선, 강사 배치까지 하루 행사를 함께 준비합니다.</p><div class="gal">
+      <figure class="tile wide"><img src="img/camp_space.webp" alt="체육관 전체에 펼쳐진 체험 부스와 아이들" loading="lazy"></figure>
+      <figure class="tile"><img src="img/camp_stage.webp" alt="무대 화면에 띄운 체험 부스 운영 안내" loading="lazy"></figure>
+      <figure class="tile"><img src="img/camp_gym.webp" alt="체육관 곳곳의 체험 부스" loading="lazy"></figure>
+    </div></div>
+    <a class="more" href="index.html#contact">캠프 문의하기 →</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <img src="img/logo-white.png" alt="은하에듀테크 로고">
+    <div>은하에듀테크 주식회사 · 대표 이은하 · 사업자등록번호 564-86-03640<br>인천광역시 서구 로봇랜드로 155-11 로봇타워 2101-1호 · 070-4042-6997 · eunha.edutech@gmail.com<br>여성기업 · 학교장터(S2B) 공급</div>
+  </div>
+</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.25});
+document.querySelectorAll('.gal video').forEach(v=>io.observe(v));
+</script>
+</body>
+</html>

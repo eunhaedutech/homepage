@@ -143,6 +143,14 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;hei
 footer{background:var(--deep);color:#b9c7e2;font-size:14px;padding:34px max(5vw,18px)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
 footer img{width:150px}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:22px;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--blue2);color:var(--blue2);font-weight:700;text-decoration:none}
+.gal-sec{margin-top:clamp(48px,7vw,88px)}
+.gal-sec h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;margin:0 0 8px}
+.gal-sec p{color:var(--mute);margin:0 0 20px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gal .tile{aspect-ratio:4/3}
+.gal .wide{grid-column:span 2;aspect-ratio:auto}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal .wide{grid-column:1/-1;aspect-ratio:16/9}}
 </style>
 </head>
 <body>
@@ -230,17 +238,16 @@ footer img{width:150px}
     <article class="prog">
       <div class="prog-head"><span class="tag">학교 · 기관</span><h3>캠프와 행사 운영</h3></div>
       <div class="pics side">
-        <figure class="tile"><video src="video/camp-mat.mp4?v=2" poster="img/camp-mat-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="매트를 밟으며 몸으로 참여하는 캠프 활동 영상"></video></figure>
-        <figure class="tile"><img src="img/play.webp" alt="화면 앞에서 손을 움직여 게임하는 아이" loading="lazy"></figure>
-        <figure class="tile"><img src="img/camp_mars.webp" alt="태블릿으로 로봇을 움직이는 탐사 미션" loading="lazy"></figure>
+        <figure class="tile"><video src="video/camp-gesture.mp4" poster="img/camp-gesture-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="화면 앞에서 몸을 움직여 인공지능 게임을 하는 학생과 구경하는 아이들"></video></figure>
+        <figure class="tile"><video src="video/camp-cheer.mp4" poster="img/camp-cheer-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="친구를 응원하며 뛰는 아이들"></video></figure>
+        <figure class="tile"><video src="video/camp-mat2.mp4" poster="img/camp-mat2-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="발판을 밟으며 디지털 미션을 하는 학생"></video></figure>
       </div>
       <div>
-        <p>하루 캠프부터 진로체험, 축제와 전시까지 기획하고 강사와 교구를 함께 운영합니다. 학년별로 출발 부스를 나눠 한 방향으로 돌면, 하루 안에 전 학년이 모두 체험할 수 있습니다.</p>
-        <ul class="dots"><li>몸과 손 동작을 인식하는 인공지능 게임을 직접 개발해 운영</li><li>학년별 부스 로테이션 설계</li><li>진로 행사와 박람회 체험 부스</li><li>학생 작품 전시</li></ul></div>
+        <p>하루 캠프부터 진로체험, 축제까지 기획하고 강사와 교구를 함께 운영합니다. 학년별로 출발 부스를 나눠 한 방향으로 돌면, 하루 안에 전 학년이 모두 체험할 수 있습니다.</p>
+        <ul class="keys"><li>손 인식 인공지능 게임</li><li>몸으로 하는 디지털 놀이</li><li>로봇 미션</li><li>학년별 부스 순환</li></ul>
+        <a class="more" href="camp.html">캠프 사진 더 보기 →</a></div>
     </article>
-    <div class="campwall one">
-      <figure class="tile"><img src="img/camp_space.webp" alt="체육관 전체에 펼쳐진 체험 부스와 아이들" loading="lazy" style="object-position:50% 60%"></figure>
-    </div>
+    
 
     <article class="prog flip">
       <div class="prog-head"><span class="tag">선생님</span><h3>교사 연수</h3></div>
