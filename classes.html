@@ -156,7 +156,7 @@ footer img{width:150px}
 .gal .item.wide{grid-column:span 2}
 .gal .item.wide .tile{aspect-ratio:16/9}
 .gal figcaption.cap{font-family:"Gaegu",sans-serif;font-weight:700;font-size:19px;line-height:1.3;color:#4a5578;padding:0 4px}
-@media(max-width:760px){.gal .item.wide{grid-column:1/-1}.gal figcaption.cap{font-size:17px}}
+@media(max-width:760px){.gal .item.wide,.gal .item.mfull{grid-column:1/-1}.gal figcaption.cap{font-size:17px}}
 .gal.two{grid-template-columns:repeat(2,minmax(0,1fr))}.gal.two .item .tile{aspect-ratio:3/2;background:#fff}.gal.two .item .tile img{object-fit:contain}
 .gal.fit .item .tile{background:#fff}.gal.fit .item .tile img{object-fit:contain}
 </style>
@@ -188,11 +188,11 @@ footer img{width:150px}
       <figure class="item"><div class="tile"><img src="img/book-door-forest.webp" alt="「이상한 문」 문 너머 숲속 모험" loading="lazy"></div><figcaption class="cap">「이상한 문」 문 너머 숲속 모험</figcaption></figure>
       <figure class="item"><div class="tile"><img src="img/book-teen-angry.webp?v=2" alt="「사춘기가 시작된 날」 "아 짜증나"" loading="lazy"></div><figcaption class="cap">「사춘기가 시작된 날」 "아 짜증나"</figcaption></figure>
       <figure class="item"><div class="tile"><img src="img/book-teen-hug.webp?v=2" alt="「사춘기가 시작된 날」 마지막 장면" loading="lazy"></div><figcaption class="cap">「사춘기가 시작된 날」 마지막 장면</figcaption></figure>
-      <figure class="item"><div class="tile"><img src="img/book-manga-school.webp?v=2" alt="학교생활을 그린 만화" loading="lazy"></div><figcaption class="cap">학교생활을 그린 만화</figcaption></figure>
+      <figure class="item mfull"><div class="tile"><img src="img/book-manga-school.webp?v=2" alt="학교생활을 그린 만화" loading="lazy"></div><figcaption class="cap">학교생활을 그린 만화</figcaption></figure>
     </div></div>
     <div class="gal-sec"><h2>인터랙티브 전시 프로젝트 「빛을 디자인하다」</h2><p>빛과 소리를 프로그래밍해 만든 작품으로 친구들 앞에서 전시회를 엽니다. 작품 안내 카드를 쓰고, 서로의 작품을 직접 작동해 보며 감상을 나눕니다.</p><div class="gal">
       <figure class="item wide"><div class="tile"><img src="img/exhibit-poster.webp" alt="「빛을 디자인하다」 전시회 포스터" loading="lazy"></div><figcaption class="cap">「빛을 디자인하다」 전시회 포스터</figcaption></figure>
-      <figure class="item"><div class="tile"><img src="img/exhibit-card.webp" alt="내 작품을 소개하는 작품 안내 카드" loading="lazy"></div><figcaption class="cap">내 작품을 소개하는 작품 안내 카드</figcaption></figure>
+      <figure class="item mfull"><div class="tile"><img src="img/exhibit-card.webp" alt="내 작품을 소개하는 작품 안내 카드" loading="lazy"></div><figcaption class="cap">내 작품을 소개하는 작품 안내 카드</figcaption></figure>
       <figure class="item wide" style="grid-column:1/-1"><div class="tile" style="aspect-ratio:21/9"><img src="img/exhibit-visit.webp" alt="친구의 작품을 작동해 보는 관람객들" loading="lazy"></div><figcaption class="cap">친구의 작품을 작동해 보는 관람객들</figcaption></figure>
     </div></div>
     <div class="gal-sec"><h2>오조봇 언플러그드 프로그래밍</h2><p>유아 · 선을 그리고 색으로 명령을 주면, 작은 로봇이 그 길을 따라 달립니다.</p><div class="gal">
@@ -218,11 +218,11 @@ footer img{width:150px}
       <figure class="item"><div class="tile"><img src="img/spike-room.webp" alt="스파이크 프라임 수업 준비를 마친 교실" loading="lazy"></div><figcaption class="cap">스파이크 프라임 수업 준비를 마친 교실</figcaption></figure>
       <figure class="item"><div class="tile"><img src="img/spike-setup.webp" alt="키트와 큰 화면으로 준비한 수업 공간" loading="lazy"></div><figcaption class="cap">키트와 큰 화면으로 준비한 수업 공간</figcaption></figure>
     </div></div>
-    <div class="gal-sec"><h2>캔바 디자인</h2><p>초등 3학년 · 태블릿과 캔바로 가게를 소개하고, 꿈의 시간표를 짜고, 작은 박물관을 열었습니다. 학부모 수업에서도 캔바를 함께 배웁니다.</p><div class="gal">
+    <div class="gal-sec"><h2>캔바 디자인</h2><p>초등 3학년 · 태블릿과 캔바로 가게를 소개하고, 꿈의 시간표를 짜고, 작은 박물관을 열었습니다. 학부모 수업에서도 캔바를 함께 배웁니다.</p><div class="gal" style="grid-auto-flow:dense">
       <figure class="item wide"><div class="tile"><video src="video/canva-food.mp4" poster="img/canva-food-poster.jpg" muted loop playsinline preload="none" aria-label="「신비한 음식점」 우리 가게를 소개합니다"></video></div><figcaption class="cap">「신비한 음식점」 우리 가게를 소개합니다</figcaption></figure>
-      <figure class="item"><div class="tile"><img src="img/canva-class.webp" alt="학부모 수업, 캔바로 글자 꾸미기" loading="lazy"></div><figcaption class="cap">학부모 수업, 캔바로 글자 꾸미기</figcaption></figure>
       <figure class="item wide"><div class="tile"><video src="video/canva-timetable.mp4" poster="img/canva-timetable-poster.jpg" muted loop playsinline preload="none" aria-label="「좋아하는 과목만 있는 시간표」"></video></div><figcaption class="cap">「좋아하는 과목만 있는 시간표」</figcaption></figure>
-      <figure class="item"><div class="tile"><video src="video/canva-firefly.mp4" poster="img/canva-firefly-poster.jpg" muted loop playsinline preload="none" aria-label="「우리나라에 사는 반딧불이 박물관」"></video></div><figcaption class="cap">「우리나라에 사는 반딧불이 박물관」</figcaption></figure>
+      <figure class="item mfull"><div class="tile"><img src="img/canva-class.webp" alt="학부모 수업, 캔바로 글자 꾸미기" loading="lazy"></div><figcaption class="cap">학부모 수업, 캔바로 글자 꾸미기</figcaption></figure>
+      <figure class="item mfull"><div class="tile"><video src="video/canva-firefly.mp4" poster="img/canva-firefly-poster.jpg" muted loop playsinline preload="none" aria-label="「우리나라에 사는 반딧불이 박물관」"></video></div><figcaption class="cap">「우리나라에 사는 반딧불이 박물관」</figcaption></figure>
     </div></div>
     <div class="gal-sec"><h2>캔바 화이트보드로 만든 우리 마을</h2><p>친구들이 만든 가게 소개, 시간표, 박물관 영상을 한 장의 마을 지도 위에 모았습니다. 지도마다 보물찾기와 퀴즈도 숨어 있어요.</p><div class="gal two">
       <figure class="item"><div class="tile"><img src="img/canva-village2.webp" alt="마음씨가 좋은 마을" loading="lazy"></div><figcaption class="cap">마음씨가 좋은 마을</figcaption></figure>
@@ -252,7 +252,7 @@ footer img{width:150px}
     </div></div>
     <div class="gal-sec"><h2>p5.js 크리에이티브 코딩</h2><p>코드로 그림을 그리고, 인공지능이 손을 알아보게 해서 움직이는 작품을 만듭니다.</p><div class="gal fit">
       <figure class="item wide"><div class="tile"><img src="img/p5-handpose.webp" alt="ml5.js로 손가락 마디 21개를 인식하기" loading="lazy"></div><figcaption class="cap">ml5.js로 손가락 마디 21개를 인식하기</figcaption></figure>
-      <figure class="item"><div class="tile"><img src="img/p5-sketch.webp" alt="랜덤과 마우스로 그리는 코드 그림" loading="lazy"></div><figcaption class="cap">랜덤과 마우스로 그리는 코드 그림</figcaption></figure>
+      <figure class="item mfull"><div class="tile"><img src="img/p5-sketch.webp" alt="랜덤과 마우스로 그리는 코드 그림" loading="lazy"></div><figcaption class="cap">랜덤과 마우스로 그리는 코드 그림</figcaption></figure>
     </div></div>
     <div class="gal-sec"><h2>레인보우미러큐브 프로그래밍</h2><p>빛과 소리를 프로그래밍하고, 나만의 작품으로 전시합니다.</p><div class="gal">
       <figure class="item"><div class="tile"><img src="img/elem_class.webp" alt="노트북으로 큐브를 프로그래밍하는 교실" loading="lazy"></div><figcaption class="cap">노트북으로 큐브를 프로그래밍하는 교실</figcaption></figure>
